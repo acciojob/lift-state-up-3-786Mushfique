@@ -7,12 +7,12 @@ const App = () => {
   const [selectedOption, setSelectedOption] = useState("");
 
   return (
-    <div>
+    <div className="parent-component">
       {/* Do not remove the main div */}
-      <h2>Selected option: {selectedOption}</h2>
-
+      <h1>Parent component</h1>
       <ChildComponent1 setSelectedOption={setSelectedOption} />
       <ChildComponent2 setSelectedOption={setSelectedOption} />
+       <p>Selected option: {selectedOption}</p>
     </div>
   );
 };
